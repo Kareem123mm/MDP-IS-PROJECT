@@ -1,81 +1,35 @@
-# 🤖 MDP Robot Navigation - Professional GUI Application
+![Robot Navigation · Python · NumPy · Tkinter](.github/cover.png)
 
-## 🌟 **FULL STANDALONE APPLICATION - NO TERMINAL NEEDED!**
+# Robot navigation with value iteration
 
-Complete MDP-based robot navigation system with **professional interactive GUI**. Ready for academic submission!
+Which path would a robot take if each move had a chance of going sideways? Explore a Markov decision process in a 4×4 grid world. The app places the policy, state values, simulation and statistics side by side in four tabs.
 
----
+## Try an experiment
 
-## ⚡ **QUICK START**
+From the project folder, use a Python installation with Tkinter support.
 
-### Launch the Application
-
-```bash
+```sh
+python -m pip install numpy matplotlib
 python app_gui.py
 ```
 
-**That's it!** Professional GUI opens automatically. No terminal commands needed!
+1. Pick a low noise level and select **Run Value Iteration**. Inspect the policy arrows and the value chart.
+2. Pick a starting state and choose **Simulate Robot**. Follow the agent through the hallway.
+3. Increase noise, solve again and compare the route from the same starting state.
+
+| Control | Effect |
+| :--- | :--- |
+| Gamma | How much the agent values future rewards |
+| Noise | How often a move can depart from the intended direction |
+| Epsilon | The tolerance the solver uses when deciding to stop |
+
+## Source guide
+
+[Environment](mdp.py) → [Value iteration](value_iteration.py) → [Simulation](simulation.py) → [Tkinter interface](app_gui.py)
+
+Read the [project documentation](PROJECT_DOCUMENTATION.md) for the model and implementation details.
 
 ---
 
-## 🎯 **Features**
+[More projects by Kareem Elghetany](https://github.com/Kareem123mm)
 
-✅ **Full GUI Application** - Complete standalone program  
-✅ **Interactive Controls** - Adjust parameters with sliders  
-✅ **Live Visualizations** - 4 different visualization tabs  
-✅ **Animated Simulations** - Watch robot navigate  
-✅ **Professional Interface** - Modern, clean design  
-✅ **Real-time Results** - Instant feedback  
-
----
-
-## 🚀 **How to Use**
-
-1. **Launch**: Run `python app_gui.py`
-2. **Configure**: Adjust gamma, noise, epsilon with sliders
-3. **Run Algorithm**: Click "▶ RUN VALUE ITERATION"
-4. **View Results**: Check all 4 visualization tabs
-5. **Simulate**: Select start state and click "🚀 SIMULATE ROBOT"
-6. **Watch**: Animated robot navigation!
-
----
-
-## 📁 **Main Files**
-
-- **`app_gui.py`** ⭐ - **Professional GUI Application (RUN THIS!)**
-- `mdp.py` - MDP environment
-- `value_iteration.py` - Algorithm
-- `simulation.py` - Simulator
-- `USER_GUIDE.txt` - Complete manual
-
----
-
-## 💻 **Requirements**
-
-```bash
-pip install numpy matplotlib
-```
-
----
-
-## 🎨 **Application Tabs**
-
-1. **🤖 Robot Hallway** - Animated movement
-2. **📈 Value Function** - Bar chart
-3. **🎯 Optimal Policy** - Policy arrows
-4. **📊 Statistics** - Complete stats
-
----
-
-## 🏆 **Perfect For**
-
-✅ Academic submissions  
-✅ Demonstrations  
-✅ Presentations  
-✅ Interactive learning  
-
----
-
-**🌟 PROFESSIONAL FULL APPLICATION - READY TO USE! 🌟**
-
-See `USER_GUIDE.txt` for detailed instructions.
